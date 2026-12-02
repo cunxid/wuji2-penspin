@@ -1,0 +1,24 @@
+sensor:
+  full_width: 1280
+  full_height: 720
+roi:
+  offset_x: 0
+  offset_y: 0
+  width: 1280
+  height: 720
+fast_roi: null
+intrinsics:
+  fx: 0.0
+  fy: 0.0
+  cx: 0.0
+  cy: 0.0
+distortion:
+  k1: 0.0
+  k2: 0.0
+  p1: 0.0
+  p2: 0.0
+  k3: 0.0
+capture:
+  exposure_time: 1000
+  gain: 200
+  frame_rate: 120

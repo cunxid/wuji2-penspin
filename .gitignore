@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+runs_sysid/
+MUJOCO_LOG.TXT

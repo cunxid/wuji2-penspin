@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wuji-penspin-rig"
+version = "0.1.0"
+description = "Wuji Hand 2 PenSpin testing rig: AprilTag pen/world observer, localhost debug dashboard, calibration tools, and a torch-free ONNX policy runtime."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Apache-2.0" }
+dependencies = [
+    "numpy>=1.26,<3",
+    "onnxruntime>=1.24.4,<2",
+    "mujoco>=3.3,<4",
+    "pyzmq>=27.0",
+    "pyyaml>=6.0",
+    "opencv-contrib-python>=4.13,<5",
+    "wuji_sdk==2026.7.2",
+    "pyrealsense2>=2.55",
+    "depthai>=2.24,<3",
+    "imageio-ffmpeg>=0.4",
+]
+
+[dependency-groups]
+dev = ["pytest>=9.0"]
+
+[tool.setuptools]
+packages = ["lib", "runtime"]
